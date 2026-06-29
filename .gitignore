@@ -1,0 +1,55 @@
+# Local Android SDK configuration
+local.properties
+
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+**/build/
+
+# Gradle wrapper
+/gradlew
+/gradlew.bat
+/gradle/wrapper
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Native build intermediates
+.cxx/
+.externalNativeBuild/
+
+# Android tooling output
+captures/
+lint/intermediates/
+navigation.json
+
+# Built packages and release artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Signing material must never be committed
+*.jks
+*.keystore
+keystore.properties
+
+# Decompiled firmware and local analysis output
+/out/
+/SystemUI_MFV_abroad.apk
+
+# Logs and operating-system files
+logs.txt
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary editor files
+*.swp
+*.swo
+*~

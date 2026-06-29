@@ -1,0 +1,4 @@
+# LSPosed instantiates this class by the name stored in assets/xposed_init.
+-keep public class com.stanuwu.carriernamechanger.CarrierNameChanger {
+    public <init>();
+}
